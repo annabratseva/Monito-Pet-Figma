@@ -1,4 +1,4 @@
-# Monito Pet
+# Monito Pet (January 2026)
 
 A pet store website built from a Figma design. Fully responsive and optimized for all device sizes.
 
