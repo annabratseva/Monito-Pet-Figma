@@ -15,3 +15,37 @@ To improve my front-end development skills, I worked on website layouts and stud
 ## Demo
 Link: https://annabratseva.github.io/Monito-Pet-Figma/
 
+
+<div align="center">
+
+# MONITO
+
+### PET STORE · EVERYTHING FOR YOUR BEST FRIEND
+
+<img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=1400" width="100%" alt="Golden retriever">
+
+## One more friend.
+### Thousands more fun!
+
+Everything your beloved pets need to live happy, healthy and joyful lives.
+
+<br>
+
+A pet store website featuring a variety of pets, food, toys, accessories and useful pet care information.
+
+<br>
+
+<img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=700" width="48%" alt="Cat">
+<img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=700" width="48%" alt="Dogs">
+
+<br>
+
+**PETS** · **ACCESSORIES** · **CARE** · **COMMUNITY**
+
+<br>
+
+*Made with love for every pet.*
+
+</div>
+
+
